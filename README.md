@@ -18,6 +18,18 @@ The Task Management Dashboard provides a centralized interface for managing task
 - **Data Persistence:** Store tasks in browser LocalStorage.
 - **Responsive Design:** Supports desktop and mobile screens.
 
+
+## Screenshots
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Dashboard
+![Dashboard](screenshots/Dashboard.png)
+
+### My Tasks
+![My Tasks](screenshots/tasks.png)
+
 ## Technology Stack
 
 | Category | Technologies |
