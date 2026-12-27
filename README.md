@@ -1,16 +1,119 @@
-# React + Vite
+# Task Management Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive task management application built using **React.js** that allows employees to organize, manage, track, and monitor their daily tasks.
 
-Currently, two official plugins are available:
+## Project Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The Task Management Dashboard provides a centralized interface for managing tasks efficiently. Users can log in, create tasks, update task details, monitor progress, and filter tasks based on status and priority.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **User Authentication:** Simulated employee login and logout.
+- **Dashboard:** Displays total, pending, in-progress, and completed task statistics.
+- **Task Management:** Create, view, update, and delete tasks.
+- **Search:** Search tasks by title.
+- **Filters:** Filter tasks by status and priority.
+- **Task Details:** View individual task information.
+- **Protected Routes:** Restrict access to application pages without login.
+- **Data Persistence:** Store tasks in browser LocalStorage.
+- **Responsive Design:** Supports desktop and mobile screens.
 
-## Expanding the ESLint configuration
+## Technology Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Category | Technologies |
+|---|---|
+| Frontend | HTML5, CSS3, JavaScript |
+| Library | React.js |
+| Routing | React Router DOM |
+| State Management | Context API, useReducer, useState |
+| React Hooks | useEffect, useContext |
+| Storage | Browser LocalStorage |
+| Development Tool | Vite |
+| Version Control | Git and GitHub |
+
+## Project Structure
+
+```text
+src/
+├── components/
+├── context/
+├── hooks/
+├── pages/
+├── reducers/
+├── assets/
+├── App.jsx
+├── App.css
+├── index.css
+└── main.jsx
+```
+
+## Installation and Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/durga-prasad-thalapala/task-management-dashboard.git
+```
+
+2. Navigate to the project directory:
+
+```bash
+cd task-management-dashboard
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+5. Open the local URL displayed in your terminal.
+
+## Demo Login Credentials
+
+| Field | Value |
+|---|---|
+| Username | employee |
+| Password | 12345 |
+
+**Note:** Authentication is simulated on the frontend for demonstration purposes. This project does not use a backend authentication service.
+
+## Task Information
+
+Each task contains:
+
+- Task ID
+- Title
+- Description
+- Priority (High, Medium, Low)
+- Status (Pending, In Progress, Completed)
+- Due Date
+
+## Data Persistence
+
+The application uses browser LocalStorage to retain task information after refreshing the page.
+
+## Future Improvements
+
+- Backend integration using Django REST Framework.
+- Database integration using PostgreSQL.
+- Secure user authentication.
+- Multiple user roles and task assignments.
+
+## Author
+
+**Durga Prasad Thalapala**
+
+[GitHub Profile](https://github.com/durga-prasad-thalapala)
+
+[LinkedIn Profile](https://linkedin.com/in/durga-prasad-thalapala-16a717326)
+
+---
+
+*Built as a practical React.js project to demonstrate frontend development and state management skills.*
